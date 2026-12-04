@@ -1,5 +1,7 @@
 # Collexa
 
+![Which invoice comes first? Sort invoices by days overdue, using the balance to break ties. invoice: I1   ·   balance: 400   ·   days overdue: 12](assets/project-illustration.jpg)
+
 **Portfolio project #5**  
 **Target roles:** Nearly all  
 **Suggested stack:** Node.js, Express, SQL
