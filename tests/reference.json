@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "Invoices reviewed": 3,
+    "Overdue balance": 1150,
+    "Follow-ups": 2
+  },
+  "rows": [
+    {
+      "invoice": "I3",
+      "balance": 750,
+      "days_overdue": 12,
+      "action": "follow up"
+    },
+    {
+      "invoice": "I1",
+      "balance": 400,
+      "days_overdue": 12,
+      "action": "follow up"
+    },
+    {
+      "invoice": "I2",
+      "balance": 650,
+      "days_overdue": 0,
+      "action": "current"
+    }
+  ]
+}

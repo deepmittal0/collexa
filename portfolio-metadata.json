@@ -1,0 +1,14 @@
+{
+  "description": "Prioritizes overdue invoices by age and outstanding balance for collections follow-up.",
+  "topics": [
+    "receivables",
+    "collections",
+    "invoicing",
+    "rest-api",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "7bc243e4292d928df302666d6506663955c91a5c"
+}
